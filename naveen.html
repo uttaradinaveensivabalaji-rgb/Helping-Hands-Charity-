@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1.0">
+        <title>forms</title>
+    </head>
+    <body style="background-color: beige;">
+        <h1>FORM</h1>
+        <!--TO COLLECT DATA FROM THE USER-->
+        <form action="serverUrl" method="post">
+            <table border="5">
+                <tr>
+                    <td><a>Name</a></td> <td><input type="text" Name="username"></td> 
+            </tr>
+            <tr>
+                <td><a>Roll Number</a></td> <td><input type="number" name="User_roll_number"></td>
+            </tr>
+            <tr>
+                <td><a>Email</a></td> <td><input type="text" name="User_Email"></td>
+            </tr>
+            <tr>
+                <td><a>DOB</a></td> <td><input type="date" name="User_DOB"></td>
+            </tr>
+           <tr>
+            <td><a>Gender</a></td> <td><input type="radio" name="User_gender" value="Male">Male</td> <td><input type="radio" name="User_gender" value="female">Female</td>
+           </tr>
+           <tr>
+            <td><a>Subjects</a></td> <td> <input type="=checkbox" name="Subjects" value="Computer Fundamentals">Computer Fundamentals</td> <td><input type="checkbox" name="Subjects" value="calculas" >Calculas</td>
+          <td><input type="checkbox" name="Subjects" value="PPS">PPS </td> <td><input type="checkbox" name="Subjects" value="EEE">EEE</td>
+           </tr> 
+           <tr>
+            <td><a>country</a></td> <td><select name="User_country"></select></td>
+            <td><option value="india">india</option></td>
+            <td><option value="china">china</option></td>
+            <td><option value="japan">japan</option></td>
+            <td> <option value="America">America</option></td>
+            <td> <option value="russia">russia</option></td>
+            <td> </select></td>
+           </tr>
+           <tr>
+            <td><a>Address</a></td> <td><input type="text_area" name="Address"></td>
+           </tr>
+           <tr>
+            <td><a>Upload project</a></td> <td><input type="file" name="User_file"></td>
+           </tr>
+           <tr>
+            <td><a>submit project link</a></td> <td><input type="url" name="User_url"></td>
+           </tr>
+           <tr>
+            <td><a>Rate us</a></td> <td><input type="range" name="User_rating"><br><br></td>
+            <td><input type="reset"></td> <td><input type="submit"></td>
+           </tr>
+        </table> 
+</body>
+</html>
